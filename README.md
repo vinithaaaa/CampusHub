@@ -1,27 +1,40 @@
 
 # CampusHub – Student & Course Management System
 
-CampusHub is a full-stack web application designed to manage student records, academic courses, and student enrollments. It also provides analytical reports to help understand academic performance across students, courses, and departments.
+<p align="center">
+  <strong>A Full-Stack Student and Course Management Application</strong>
+</p>
 
-## Features
+## 🚀 Live Demo
+
+**Live Application:** https://frontend-one-delta-88.vercel.app
+
+**GitHub Repository:** https://github.com/vinithaaaa/CampusHub
+
+**Backend API:** https://campushub-backend-km93.onrender.com
+
+---
+
+## 📌 About the Project
+
+CampusHub is a full-stack web application designed to manage student records, academic courses, and student enrollments. It also provides analytical reports to understand academic performance across students, courses, and departments.
+
+## ✨ Features
 
 ### 1. Student Management
-- Add new student records.
-- View and search students.
-- Update student information.
-- Delete student records.
-- Filter by department and semester.
+- Add, view, search, update, and delete student records.
+- Filter students by department and semester.
 
 ### 2. Course Management
-- Add and manage courses.
+- Add and manage academic courses.
 - Search courses by course code or name.
 - Filter courses by department and credits.
 - Update and delete course records.
 
 ### 3. Enrollment Management
 - Enroll students in courses.
-- View and manage enrollments.
-- Update enrollment marks.
+- Manage enrollment records.
+- Update student marks.
 - Filter enrollments by academic year, student, course, and marks.
 - Prevent duplicate enrollments for the same student, course, and academic year.
 
@@ -35,70 +48,53 @@ CampusHub is a full-stack web application designed to manage student records, ac
 - Department-wise analytics.
 - Recent enrollment records.
 
-## Technology Stack
+## 🛠️ Technology Stack
 
 | Layer | Technologies |
 |---|---|
 | Frontend | React.js, Vite, CSS |
 | Backend | Node.js, Express.js |
-| Database | MongoDB |
+| Database | MongoDB Atlas |
 | ODM | Mongoose |
 | API | REST API |
-| Development Tools | VS Code, MongoDB Compass, Git, GitHub |
+| Deployment | Vercel, Render, MongoDB Atlas |
+| Tools | Git, GitHub, VS Code, MongoDB Compass |
 
-## Project Structure
+## 🏗️ Project Structure
 
 ```text
 student-course-management/
-│
 ├── backend/
 │   ├── config/
 │   ├── models/
-│   │   ├── Student.js
-│   │   ├── Course.js
-│   │   └── Enrollment.js
 │   ├── routes/
-│   │   ├── students.js
-│   │   ├── courses.js
-│   │   ├── enrollments.js
-│   │   └── reports.js
 │   ├── server.js
-│   ├── package.json
-│   └── .env.example
-│
+│   └── package.json
 ├── frontend/
 │   ├── public/
 │   ├── src/
-│   │   ├── assets/
-│   │   ├── App.jsx
-│   │   ├── App.css
-│   │   ├── index.css
-│   │   └── main.jsx
 │   ├── package.json
-│   └── .env.example
-│
+│   └── vite.config.js
 ├── .gitignore
-└── README.md
+├── README.md
+└── package.json
 ```
 
-## Getting Started
+## ⚙️ Run Locally
 
 ### Prerequisites
-
-Make sure you have installed:
-
 - Node.js and npm
-- MongoDB Community Server or a MongoDB Atlas database
+- MongoDB Community Server or MongoDB Atlas
 - Git
 
 ### 1. Clone the Repository
 
 ```bash
-git clone YOUR_GITHUB_REPOSITORY_URL
-cd student-course-management
+git clone https://github.com/vinithaaaa/CampusHub.git
+cd CampusHub
 ```
 
-### 2. Set Up the Backend
+### 2. Configure and Start the Backend
 
 ```bash
 cd backend
@@ -109,7 +105,7 @@ Create a `.env` file inside the backend folder:
 
 ```env
 PORT=5001
-MONGODB_URI=mongodb://127.0.0.1:27017/studentCourseDB
+MONGODB_URI=your_mongodb_connection_string
 ```
 
 Start the backend:
@@ -118,13 +114,7 @@ Start the backend:
 npm start
 ```
 
-The backend runs at:
-
-```text
-http://localhost:5001
-```
-
-### 3. Set Up the Frontend
+### 3. Configure and Start the Frontend
 
 Open another terminal:
 
@@ -145,52 +135,37 @@ Start the frontend:
 npm run dev
 ```
 
-Open the application at:
+Open http://localhost:5173 in your browser.
 
-```text
-http://localhost:5173
-```
+## 📊 Database Design
 
-## API Endpoints
+The application uses three primary MongoDB collections:
 
-| Method | Endpoint | Description |
-|---|---|---|
-| GET | `/api/students` | Get students |
-| POST | `/api/students` | Add a student |
-| PUT | `/api/students/:id` | Update a student |
-| DELETE | `/api/students/:id` | Delete a student |
-| GET | `/api/courses` | Get courses |
-| POST | `/api/courses` | Add a course |
-| PUT | `/api/courses/:id` | Update a course |
-| DELETE | `/api/courses/:id` | Delete a course |
-| GET | `/api/enrollments` | Get enrollments |
-| POST | `/api/enrollments` | Add an enrollment |
-| PUT | `/api/enrollments/:id` | Update an enrollment |
-| DELETE | `/api/enrollments/:id` | Delete an enrollment |
-| GET | `/api/reports/summary` | Get academic reports |
+- **Students:** Stores student information.
+- **Courses:** Stores academic course details.
+- **Enrollments:** Connects students with courses and stores academic marks.
 
-## Database Features
-
-- MongoDB collections for students, courses, and enrollments.
+Database features include:
 - Mongoose schemas and validation.
 - Unique indexes for student USNs and course codes.
-- Compound unique index to prevent duplicate enrollments.
+- Compound unique index for enrollment records.
 - MongoDB collection-level validation.
-- Aggregation pipelines for academic reporting and analytics.
+- Aggregation pipelines for analytical reports.
 
-## Testing
+## 🧪 Testing
 
 The application was tested for:
 
 - Student CRUD operations.
 - Course CRUD operations.
 - Enrollment CRUD operations.
-- Search, filtering, and sorting.
+- Search, sorting, and filtering.
 - Database validation and duplicate prevention.
 - MongoDB integration.
 - Reports and aggregation results.
+- Live frontend and backend connectivity.
 
-## Future Enhancements
+## 🔮 Future Enhancements
 
 - Authentication and role-based access control.
 - Student and faculty dashboards.
@@ -198,12 +173,14 @@ The application was tested for:
 - Pagination for large datasets.
 - Enhanced analytics and visualizations.
 
-## Author
+## 👩‍💻 Author
 
 **Vinitha M**
 
 Computer Science and Engineering
 
+**GitHub:** https://github.com/vinithaaaa
+
 ---
 
-Built as a full-stack NoSQL database management project using MongoDB, Express.js, React.js, and Node.js.
+Built with React.js, Node.js, Express.js, and MongoDB.
